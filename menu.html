@@ -4,70 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Menu - Coffee Shop</title>
-<style>
-  body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    margin: 0;
-    padding: 20px;
-  }
-  header {
-    display: flex;
-    align-items: center;
-    gap: 60px;
-    padding: 10px 20px;
-    border: 1px solid black;
-  }
-  .logo {
-    font-size: 40px;
-  }
-  nav {
-    flex: 1;
-  }
-  nav ul {
-    display: flex;
-    gap: 50px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .login {
-    margin-left: auto;
-  }
-  main {
-    flex: 1;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-top: 20px;
-  }
-  section {
-    border: 1px solid black;
-    padding: 20px;
-  }
-  section h2 {
-    margin: 0 0 10px;
-    padding-bottom: 10px;
-    border-bottom: 1px dashed black;
-  }
-  .item {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 10px;
-  }
-  .item small {
-    display: block;
-  }
-  .active {
-    text-decoration: underline;
-  }
-  a {
-    text-decoration: none;
-  }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="page">
+<body class="page menu-page">
   <header class="site-header">
     <div class="logo">Logo</div>
     <nav class="main-nav">
@@ -79,8 +18,6 @@
         <li class="nav-item login"><a class="nav-link" href="login.html">login</a></li>
       </ul>
     </nav>
-    <link rel="stylesheet" href="menu.css" class="page-stylesheet">
-
   </header>
 
   <main class="page-main">
