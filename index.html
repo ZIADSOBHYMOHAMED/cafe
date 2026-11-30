@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee Shop</title>
+<style>
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 10px 20px;
+    border: 1px solid black;
+  }
+  .logo {
+    font-size: 40px;
+  }
+  nav {
+    flex: 1;
+  }
+  nav ul {
+    display: flex;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .login {
+    margin-left: auto;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+  }
+  .active {
+    text-decoration: underline;
+  }
+  a {
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">Logo</div>
+    <nav>
+      <ul>
+        <li class="active"><a href="index.html">home</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="menu.html">menu</a></li>
+        <li><a href="reviews.html">reviews</a></li>
+        <li class="login"><a href="login.html">login</a></li>
+      </ul>
+    </nav>
+        <link rel="stylesheet" href="index.css">
+
+  </header>
+
+  <main>
+    <div>
+      Welcome<br>
+      We serve the richest coffee in the city!<br>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+    </div>
+  </main>
+</body>
+</html>

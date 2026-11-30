@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviews - Coffee Shop</title>
+<style>
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 10px 20px;
+    border: 1px solid black;
+  }
+  .logo {
+    font-size: 40px;
+  }
+  nav {
+    flex: 1;
+  }
+  nav ul {
+    display: flex;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .login {
+    margin-left: auto;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+    padding: 40px 80px;
+    border: 1px solid black;
+    width: 100%;
+  }
+  .review {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+    padding: 30px;
+    border: 1px solid black;
+  }
+  .review-top {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  .avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+  }
+  .stars {
+    display: flex;
+    gap: 5px;
+  }
+  .stars img {
+    width: 24px;
+    height: 24px;
+  }
+  a {
+    text-decoration: none;
+  }
+  .active {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">Logo</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="menu.html">menu</a></li>
+        <li class="active"><a href="reviews.html">reviews</a></li>
+        <li class="login"><a href="login.html">login</a></li>
+      </ul>
+    </nav>
+    <link rel="stylesheet" href="index.css">
+
+  </header>
+
+  <main>
+    <article class="review">
+      <div class="review-top">
+        <img class="avatar" src="img/cherkie-mahrez.png" alt="Charlie Kirk">
+        <div>
+          <h3>Cherkie Mahrez</h3>
+          <div class="stars">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+          </div>
+        </div>
+      </div>
+      <p>One of the best coffees I have ever drunk, great experience</p>
+    </article>
+
+    <article class="review">
+      <div class="review-top">
+        <img class="avatar" src="img/erling-kane.png" alt="Sam Altman">
+        <div>
+          <h3>Erling Kane</h3>
+          <div class="stars">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-solid-full.svg" alt="star">
+            <img src="svg/star-regular-full.svg" alt="star">
+          </div>
+        </div>
+      </div>
+      <p>Staff is so good and kind</p>
+    </article>
+  </main>
+</body>
+</html>
