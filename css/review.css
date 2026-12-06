@@ -1,0 +1,31 @@
+/* The craft page replaces placeholder testimonials with honest cafe values. */
+.reviews-page .craft-hero { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(45px, 8vw, 100px); padding-block: 82px 40px; }
+.craft-hero > div { max-width: 480px; }
+.craft-hero h1 { font-size: clamp(46px, 5.5vw, 68px); }
+.craft-hero > div > p:not(.eyebrow) { margin-bottom: 25px; color: var(--muted); }
+.craft-hero figure { margin: 0; }
+.craft-hero figure img { width: 100%; height: 430px; border-radius: 12px 130px 12px 12px; object-fit: cover; }
+.craft-hero figcaption { padding-top: 10px; color: var(--muted); font-size: 11px; }
+.craft-details { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(35px, 8vw, 100px); }
+.craft-heading h2 { max-width: 410px; }
+.craft-heading > p:last-child { max-width: 370px; color: var(--muted); font-size: 14px; }
+.craft-list { border-top: 1px solid var(--line); }
+.craft-list article { display: grid; grid-template-columns: 45px 1fr; gap: 14px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.craft-list article > span { padding-top: 4px; color: var(--copper); font-size: 11px; font-weight: 750; }
+.craft-list h3 { margin-bottom: 6px; font-family: var(--serif); font-size: 23px; font-weight: 500; }
+.craft-list p { max-width: 480px; margin: 0; color: var(--muted); font-size: 13px; }
+.beans-banner { position: relative; height: 290px; overflow: hidden; margin-bottom: 20px; border-radius: 10px; }
+.beans-banner::after { position: absolute; inset: 20% 0 0; background: linear-gradient(transparent, rgba(18, 24, 18, .75)); content: ""; }
+.beans-banner img { width: 100%; height: 100%; object-fit: cover; object-position: center 56%; }
+.beans-banner figcaption { position: absolute; z-index: 1; right: 24px; bottom: 20px; left: 24px; color: white; font-family: var(--serif); font-size: 28px; }
+
+@media (max-width: 760px) {
+  .reviews-page .craft-hero { grid-template-columns: 1fr; gap: 28px; padding-block: 55px 20px; }
+  .craft-hero figure img { height: 370px; }
+  .craft-details { grid-template-columns: 1fr; gap: 24px; }
+  .beans-banner { height: 240px; }
+}
+@media (max-width: 440px) {
+  .craft-hero figure img { height: 300px; }
+  .beans-banner figcaption { font-size: 22px; }
+}
