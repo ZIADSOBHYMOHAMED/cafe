@@ -21,7 +21,8 @@ if (siteHeader && siteNavigation) {
       toggleButton.setAttribute("aria-expanded", String(!isCollapsed));
     };
 
-    const syncNavigationToScreenSize = () => setNavigationCollapsed(mobileNavigation.matches);
+    const syncNavigationToScreenSize = () =>
+      setNavigationCollapsed(mobileNavigation.matches);
     const closeNavigation = () => setNavigationCollapsed(true);
 
     syncNavigationToScreenSize();
@@ -33,7 +34,8 @@ if (siteHeader && siteNavigation) {
     });
 
     navigationList.addEventListener("click", (event) => {
-      if (mobileNavigation.matches && event.target.closest("a")) closeNavigation();
+      if (mobileNavigation.matches && event.target.closest("a"))
+        closeNavigation();
     });
 
     document.addEventListener("keydown", (event) => {
@@ -59,6 +61,11 @@ const updateBackToTopVisibility = () => {
 
 window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
 backToTopButton.addEventListener("click", () => {
-  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+  window.scrollTo({
+    top: 0,
+    behavior: prefersReducedMotion ? "auto" : "smooth",
+  });
 });

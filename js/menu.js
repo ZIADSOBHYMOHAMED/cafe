@@ -16,10 +16,13 @@ if (menuMain && menuLayout) {
     status.setAttribute("role", "status");
     status.setAttribute("aria-live", "polite");
 
-    const categoryNames = ["All", ...menuSections.map((section) => {
-      const heading = section.querySelector(".menu-heading");
-      return heading?.textContent.trim() || "Category";
-    })];
+    const categoryNames = [
+      "All",
+      ...menuSections.map((section) => {
+        const heading = section.querySelector(".menu-heading");
+        return heading?.textContent.trim() || "Category";
+      }),
+    ];
 
     categoryNames.forEach((categoryName, index) => {
       const filterButton = document.createElement("button");
@@ -37,7 +40,10 @@ if (menuMain && menuLayout) {
           button.setAttribute("aria-pressed", String(button === filterButton));
         });
 
-        status.textContent = index === 0 ? "Showing all menu categories." : `Showing ${categoryName}.`;
+        status.textContent =
+          index === 0
+            ? "Showing all menu categories."
+            : `Showing ${categoryName}.`;
       });
 
       filterBar.append(filterButton);

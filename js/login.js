@@ -17,12 +17,16 @@ if (loginForm) {
 
     if (!loginForm.reportValidity()) return;
 
-    showFeedback("Your details are valid. Sign-in needs a connected account service.");
+    showFeedback(
+      "Your details are valid. Sign-in needs a connected account service.",
+    );
   });
 
   const createAccountButton = loginForm.querySelector(".btn-secondary");
   createAccountButton?.addEventListener("click", () => {
-    showFeedback("Account creation is unavailable until an account service is connected.");
+    showFeedback(
+      "Account creation is unavailable until an account service is connected.",
+    );
   });
 
   const forgotPasswordLink = loginForm.querySelector(".forgot-link");
