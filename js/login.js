@@ -1,37 +1,28 @@
-// Legacy login-form helper retained from the earlier page; current pages do not load it because this demo has no authentication service.
 const loginForm = document.querySelector(".login-form");
 
 if (loginForm) {
-  const feedback = document.createElement("p");
-  feedback.className = "form-feedback";
-  feedback.setAttribute("role", "status");
-  feedback.setAttribute("aria-live", "polite");
-  loginForm.append(feedback);
-
-  const showFeedback = (message) => {
-    feedback.textContent = message;
-  };
+  const emailInput = loginForm.querySelector("#email");
+  const passwordInput = loginForm.querySelector("#password");
+  const feedback = loginForm.querySelector(".form-feedback");
 
   loginForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    feedback.classList.remove("is-error");
 
-    if (!loginForm.reportValidity()) return;
+    if (!emailInput.validity.valid) {
+      feedback.textContent = "Enter a valid email address.";
+      feedback.classList.add("is-error");
+      emailInput.focus();
+      return;
+    }
 
-    showFeedback(
-      "Your details are valid. Sign-in needs a connected account service.",
-    );
-  });
+    if (!passwordInput.validity.valid) {
+      feedback.textContent = "Your password must contain at least 8 characters.";
+      feedback.classList.add("is-error");
+      passwordInput.focus();
+      return;
+    }
 
-  const createAccountButton = loginForm.querySelector(".btn-secondary");
-  createAccountButton?.addEventListener("click", () => {
-    showFeedback(
-      "Account creation is unavailable until an account service is connected.",
-    );
-  });
-
-  const forgotPasswordLink = loginForm.querySelector(".forgot-link");
-  forgotPasswordLink?.addEventListener("click", (event) => {
-    event.preventDefault();
-    showFeedback("Password reset needs a connected account service.");
+    feedback.textContent = "Your details look valid. Connect an authentication service to finish signing in.";
   });
 }
