@@ -1,4 +1,3 @@
-// Adds accessible category filters to the menu page's existing sections.
 const menuMain = document.querySelector(".menu-page main");
 const menuLayout = menuMain?.querySelector(".menu-layout");
 
